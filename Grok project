@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grok Cosmic Hub</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at center, #0a0a1f 0%, #000000 100%);
+      color: #e0e0ff;
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Космический фон с лёгкими звёздами */
+    body::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: 
+        radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1px),
+        radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 80px 80px, 120px 120px;
+      background-position: 0 0, 40px 40px;
+      pointer-events: none;
+      z-index: -1;
+      animation: stars 80s linear infinite;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 900px;
+      padding: 40px 20px;
+      z-index: 2;
+    }
+
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 4.5rem;
+      background: linear-gradient(90deg, #00f5ff, #a855f7, #00f5ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+      text-shadow: 0 0 40px rgba(0, 245, 255, 0.6);
+    }
+
+    .subtitle {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+      color: #a0a0ff;
+    }
+
+    .tagline {
+      font-size: 1.4rem;
+      margin-bottom: 60px;
+      opacity: 0.9;
+      letter-spacing: 2px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-bottom: 70px;
+    }
+
+    .feature {
+      background: rgba(20, 20, 50, 0.6);
+      border: 1px solid rgba(0, 245, 255, 0.3);
+      border-radius: 20px;
+      padding: 30px 25px;
+      width: 280px;
+      transition: all 0.4s ease;
+      box-shadow: 0 0 30px rgba(0, 245, 255, 0.1);
+    }
+
+    .feature:hover {
+      transform: translateY(-15px) scale(1.03);
+      border-color: #00f5ff;
+      box-shadow: 0 0 50px rgba(0, 245, 255, 0.4);
+    }
+
+    .emoji {
+      font-size: 4.5rem;
+      margin-bottom: 20px;
+      display: block;
+      filter: drop-shadow(0 0 20px currentColor);
+    }
+
+    .feature h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #00f5ff;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 18px 50px;
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: white;
+      background: linear-gradient(45deg, #00f5ff, #a855f7);
+      border: none;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 0 40px rgba(0, 245, 255, 0.6);
+      transition: all 0.3s ease;
+    }
+
+    .cta-button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 60px rgba(168, 85, 247, 0.8);
+    }
+
+    footer {
+      margin-top: 80px;
+      opacity: 0.6;
+      font-size: 0.95rem;
+    }
+
+    @keyframes stars {
+      0% { background-position: 0 0, 40px 40px; }
+      100% { background-position: 1000px 1000px, 1040px 1040px; }
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 3.2rem; }
+      .subtitle { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Grok Cosmic Hub</h1>
+    <div class="subtitle"># GROK</div>
+    <div class="tagline">SUPER INTELLIGENCE HUB</div>
+
+    <div class="features">
+      <div class="feature">
+        <span class="emoji">👁️</span>
+        <h3>Зрение</h3>
+        <p>Анализ изображений, понимание мира через камеру и визуальные данные</p>
+      </div>
+      
+      <div class="feature">
+        <span class="emoji">🧠</span>
+        <h3>Логика</h3>
+        <p>Решение сложнейших задач, написание кода и глубокий анализ</p>
+      </div>
+      
+      <div class="feature">
+        <span class="emoji">🎨</span>
+        <h3>Творчество</h3>
+        <p>Генерация идей, текстов, стихов и визуальных шедевров</p>
+      </div>
+    </div>
+
+    <a href="https://x.ai" target="_blank" class="cta-button">
+      ВОЙТИ ВО ВСЕЛЕННУЮ
+    </a>
+
+    <footer>
+      Powered by Grok • xAI • 2026
+    </footer>
+  </div>
+</body>
+</html>
